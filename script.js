@@ -17,7 +17,11 @@ for (let i = 0; i < size*size; i++) {
 
 
 square.addEventListener('mouseover', () => {
-  square.style.backgroundColor = 'black';
+  r=Math.floor(Math.random()*256);
+  g=Math.floor(Math.random()*256);
+  b=Math.floor(Math.random()*256);
+  square.style.backgroundColor = `rgb(${r},${g},${b})`;
+
 });
 container.appendChild(square);
 }
@@ -35,3 +39,5 @@ reset.addEventListener('click', () => {
 creategrid(Size);
   
   });
+
+  
